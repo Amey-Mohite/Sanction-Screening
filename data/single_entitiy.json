@@ -1,0 +1,43 @@
+{
+    "DATA_SOURCE": "OS_GB_FCDO_SANCTIONS",
+    "RECORD_ID": "NK-23dinXRmxTu4sehASYNAGE",
+    "RECORD_TYPE": "PERSON",
+    "LAST_CHANGE": "2024-05-09T21:39:15",
+    "NAMES": [
+        {
+            "NAME_TYPE": "PRIMARY",
+            "NAME_FULL": "Irina Anatolievna KOSTENKO"
+        },
+        {
+            "NAME_TYPE": "ALIAS",
+            "NAME_FULL": "Irina Anatolyevna KOSTENKO"
+        }
+    ],
+    "RISKS": [
+        {
+            "TOPIC": "sanction"
+        }
+    ],
+    "ADDRESSES": [
+        {
+            "ADDR_FULL": "97 Artema St, Donetsk, 283001, Ukraine"
+        }
+    ],
+    "DATES": [
+        {
+            "DATE_OF_BIRTH": "1967-05-08"
+        }
+    ],
+    "COUNTRIES": [
+        {
+            "NATIONALITY": "UA"
+        }
+    ],
+    "IDENTIFIERS": [
+        {
+            "OTHER_ID_TYPE": "OPEN_SANCTIONS",
+            "OTHER_ID_NUMBER": "NK-23dinXRmxTu4sehASYNAGE"
+        }
+    ],
+    "URL": "https://www.opensanctions.org/entities/NK-23dinXRmxTu4sehASYNAGE"
+}
